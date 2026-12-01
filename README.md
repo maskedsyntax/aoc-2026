@@ -1,2 +1,2 @@
-# aoc-2025
-Advent of Code 2025 solutions
+# aoc-2026
+Advent of Code 2026 solutions in Java.
